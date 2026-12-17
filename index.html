@@ -642,11 +642,140 @@ dialog {border-radius:18px}
   .product-name {font-size:1.18rem}
 }
 
+/* Modellval och jämförelse */
+:root{--accent:#123f34;--track:#899c92;--highlight:#e6f3eb;--focus:#2c755c}
+.catalog-tools {display:flex;align-items:center;gap:22px}
+.catalog-tools .text-btn {padding:0;gap:8px;min-height:44px}
+#adjust-room span {font-variant-numeric:tabular-nums}
+#adjust-room .icon {display:block}
+.model.picked {box-shadow:inset 0 0 0 2px #165440}
+.model.picked .sub {color:#103b31;font-weight:650;display:flex;align-items:center;gap:7px}
+.model.picked .sub::before {content:"";flex:none;width:11px;height:6px;border:solid currentColor;border-width:0 0 2px 2px;transform:translateY(-2px) rotate(-45deg)}
+#panel[data-screen="guide"] {width:min(920px,calc(100% - 44px));background:var(--surface)}
+#panel[data-screen="guide"] .close {color:#123f34;background:#fff;top:14px;right:14px}
+#panel[data-screen="guide"] .close:hover {background:#123f34;color:#fff}
+.guide-grid {display:grid;grid-template-columns:52% 48%;min-height:470px}
+#panel .room-picker {padding:clamp(30px,3.55vw,52px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.room-picker h2 {padding:0;margin:0 0 16px;font-size:clamp(2rem,3.4vw,2.52rem);font-weight:550;letter-spacing:-.05em;line-height:1.08;text-wrap:balance;color:var(--heading)}
+.room-picker .modal-copy {font-size:1.03rem;line-height:1.55}
+.area-tabs {margin:27px 0 19px;border-radius:12px;gap:4px}
+.area-tabs button {min-height:44px;transition:background .16s}
+.area-tabs button[aria-pressed=true] {background:var(--accent);color:var(--surface);box-shadow:none;font-weight:570}
+#known-size,#measurements {min-height:126px}
+.guide-label {margin:0;min-height:46px;line-height:1.2}
+.guide-label output {color:var(--heading);font-size:clamp(1.7rem,2.5vw,2rem);font-weight:545;line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+#area {display:block;appearance:none;-webkit-appearance:none;height:44px;border-radius:6px;background:linear-gradient(to right,var(--accent) 0 var(--pos),var(--track) var(--pos) 100%) center / 100% 5px no-repeat}
+#area::-webkit-slider-thumb {width:26px;height:26px;background:var(--accent);border:3px solid var(--surface);box-shadow:0 0 0 1px var(--accent);border-radius:50%;appearance:none;-webkit-appearance:none}
+#area::-moz-range-thumb {width:20px;height:20px;background:var(--accent);border:3px solid var(--surface);box-shadow:0 0 0 1px var(--accent);border-radius:50%}
+.range-ends {font-size:.9rem;line-height:1.35}
+.guide-more {margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.guide-more .text-btn {gap:9px;color:var(--accent)}
+.guide-more .fineprint {font-size:.84rem;margin-top:8px}
+#measure-answer {font-size:.96rem;line-height:1.4;margin-top:11px}
+#measurements input {border-radius:8px;height:47px}
+#measurements [aria-invalid=true] {border-color:#b13425;box-shadow:inset 0 0 0 1px #b13425}
+.result {background:var(--studio);color:#0e352b;display:flex;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;padding:34px 32px 38px;min-width:0}
+.suggestion {display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;color:inherit;min-height:0}
+.studio {display:flex;align-items:center;justify-content:center;width:100%;margin:0 auto 4px;overflow:hidden}
+.studio img {width:100%;height:clamp(206px,29vh,275px);max-width:100%;object-fit:contain;filter:brightness(1.075);mix-blend-mode:multiply;mask-image:linear-gradient(to bottom,transparent,#000 5%,#000 96%,transparent);border-radius:0}
+.kicker {display:block;font-size:.92rem;font-weight:520;letter-spacing:-.012em;color:#364f44}
+.suggestion h3 {font-size:2rem;font-weight:570;letter-spacing:-.05em;line-height:1.15;margin:6px 0 5px;color:#0e352b}
+.suggestion p {color:#30463d;font-size:1rem}
+.suggestion.large {padding:0;max-width:31ch;margin:auto;text-wrap:balance}
+.suggestion.large h3 {font-size:1.8rem;margin-bottom:14px}
+.result.unmeasured {background:var(--studio) center /cover}
+#guide-actions {margin-top:22px;justify-content:center}
+#guide-actions .btn {padding:0 23px;min-height:48px;gap:18px;background:#123f34;color:#fff;font-size:1rem}
+#guide-actions .btn:hover {background:#205d4a}
+#guide-actions .icon {width:20px}
+#panel[data-screen="compare"] .content {padding:36px 38px 28px}
+.comparison {margin:20px auto 16px}
+.comparison th,.comparison td {padding:10px 4px}
+.comparison thead th {font-size:1.13rem}
+.comparison thead button {display:block;width:100%}
+.comparison thead img {border-radius:8px;width:min(114px,90%);display:block;aspect-ratio:1;object-fit:contain}
+.comparison .match {background:var(--highlight);font-weight:660;color:var(--heading)}
+.comparison thead .match {border-radius:12px 12px 0 0}
+.comparison tfoot .match {border-radius:0 0 12px 12px}
+.comparison tfoot td {padding:2px 4px}
+.comparison tfoot button {min-height:44px;min-width:44px;width:100%}
+.shared {font-size:.96rem;color:var(--prose);margin:0 0 18px}
+#panel[data-screen="compare"] .fineprint {margin-top:14px}
+#panel button:focus-visible,#panel input:focus-visible, .model:focus-visible {outline-color:var(--focus)}
+#panel .result button:focus-visible,#panel[data-screen="guide"] .close:focus-visible {outline-color:#184634!important}
+@media (prefers-color-scheme: dark) {
+  :root {--accent:#bcf2d6;--track:#869f95;--highlight:#274e41;--focus:#bcf2d6}
+  #measurements [aria-invalid=true] {border-color:#ffc1aa;box-shadow:inset 0 0 0 1px #ffc1aa}
+  .model.picked {box-shadow:inset 0 0 0 3px #31775c}
+}
+@media(max-width:800px){
+  #panel[data-screen="guide"] {width:min(510px,calc(100% - 24px));max-height:94dvh}
+  .guide-grid {display:flex;flex-direction:column;min-height:0}
+  #panel[data-screen="guide"] .close {background:var(--faint);color:var(--ink);width:44px;height:44px;top:10px;right:10px}
+  #panel[data-screen="guide"] .close:hover {background:var(--accent);color:var(--surface)}
+  #panel .room-picker {padding:26px 23px 0;display:contents}
+  .room-picker h2,.room-picker .modal-copy,.room-picker .area-tabs,#known-size,#measurements,.guide-more {margin-inline:22px}
+  .room-picker h2 {margin-top:24px;padding-right:42px;font-size:clamp(1.55rem,6.6vw,2.05rem);margin-bottom:13px}
+  .room-picker .modal-copy {font-size:.97rem;line-height:1.48}
+  .area-tabs {margin-block:18px 12px}
+  .area-tabs button {font-size:.91rem;padding:0 4px}
+  #known-size,#measurements {min-height:116px}
+  .guide-label {min-height:40px}
+  .guide-label output {font-size:1.6rem}
+  .guide-more {order:4;display:flex;flex-direction:column;align-items:center;justify-content:center;margin-block:0;padding-block:6px 19px;border:0;text-align:center}
+  .guide-more .fineprint {font-size:.805rem;margin-top:5px;text-wrap:balance}
+  .result {margin:10px 16px 0;border-radius:12px;padding:13px 15px 17px}
+  .result.unmeasured {display:none}
+  .suggestion {display:grid;grid-template-columns:37% 1fr;align-items:center;gap:10px;text-align:left}
+  .suggestion.large {display:block;margin:0;max-width:none;padding:10px}
+  .studio {margin:0}
+  .studio img {height:clamp(104px,16vh,142px)}
+  .kicker {font-size:.85rem}
+  .suggestion h3 {font-size:1.5rem;margin-block:4px}
+  .suggestion p {font-size:.92rem;line-height:1.4}
+  #guide-actions {margin-top:8px}
+  #guide-actions .btn {width:100%;font-size:.96rem;min-height:46px}
+  #panel[data-screen="compare"] .content {padding:25px 16px 21px}
+  #panel[data-screen="compare"] h2 {padding-right:44px;font-size:clamp(1.55rem,6.55vw,2.1rem)}
+  #panel[data-screen="compare"] .modal-copy, .shared {font-size:.94rem;line-height:1.47}
+  .comparison {margin:16px auto}
+  .comparison th,.comparison td {padding:9px 2px;font-size:.89rem;line-height:1.38}
+  .comparison thead th {font-size:1rem}
+  .comparison tbody th {font-weight:500}
+  .comparison tfoot td {padding:0}
+  .catalog-tools {gap:14px}
+  .catalog-tools .text-btn {font-size:.93rem;gap:7px}
+  .section-top:has(#adjust-room:not([hidden])) {margin-bottom:10px;flex-wrap:wrap;gap:6px}
+  .section-top:has(#adjust-room:not([hidden])) .catalog-tools {justify-content:space-between;width:100%}
+  .section-top:has(#adjust-room:not([hidden])) .compare-more{display:inline}
+  .section-top:has(#adjust-room:not([hidden])) .icon {display:inline}
+}
+@media(max-width:395px){
+  #panel[data-screen="compare"] {width:calc(100% - 14px)}
+  #panel[data-screen="compare"] .content {padding-inline:11px}
+  .comparison th,.comparison td {font-size:.84rem}
+  .room-picker h2,.room-picker .modal-copy,.room-picker .area-tabs,#known-size,#measurements,.guide-more {margin-inline:16px}
+  .room-picker h2 {font-size:1.42rem}
+  .dimensions {gap:10px}
+  .dimensions .field {font-size:.88rem}
+  .result {margin-inline:12px;padding:11px 10px 12px}
+  .suggestion {gap:5px}
+  .kicker {font-size:.81rem}
+  .suggestion h3 {font-size:1.34rem}
+  .suggestion p {font-size:.865rem}
+  .studio img {height:103px}
+}
+@media (forced-colors:active){
+  #area {appearance:auto}
+  .model.picked,.area-tabs button[aria-pressed=true] {border:2px solid Highlight}
+}
+
 </style>
   
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
     <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
     <symbol id="settings" viewBox="0 0 24 24"><path d="M2.5 7h3m5 0h11m-19 10h11m5 0h3"/><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol>
     <symbol id="message" viewBox="0 0 24 24"><path d="M21 11.6a8.8 8.8 0 0 1-9 8.6 9.5 9.5 0 0 1-4.1-.91l-5 1.35 1.45-4.57a8.3 8.3 0 0 1-1.36-4.47A8.8 8.8 0 0 1 12 3a8.8 8.8 0 0 1 9 8.6Z"/></symbol>
@@ -703,7 +832,10 @@ dialog {border-radius:18px}
     <section id="luftrenare" class="wrap segment">
       <div class="section-top">
         <h2>Våra luftrenare</h2>
-        <button data-open="compare" class="text-btn"><svg class="icon" aria-hidden="true"><use href="#compare"/></svg><span>Jämför<span class="compare-more"> modeller</span></span></button>
+        <div class="catalog-tools">
+          <button data-open="guide" id="adjust-room" class="text-btn" hidden><svg class="icon" aria-hidden="true"><use href="#settings"/></svg><span></span></button>
+          <button data-open="compare" class="text-btn"><svg class="icon" aria-hidden="true"><use href="#compare"/></svg><span>Jämför<span class="compare-more"> modeller</span></span></button>
+        </div>
       </div>
       <div class="products">
         <button class="model" data-model="mini">
@@ -813,7 +945,11 @@ function mobileNav(open) {
   burger.setAttribute('aria-label',open ? 'Stäng meny' : 'Öppna meny');
   dropdown(false);
 }
-burger.addEventListener('click',()=>mobileNav(!nav.classList.contains('expanded')));
+burger.addEventListener('click',()=>{
+  const open=!nav.classList.contains('expanded');
+  mobileNav(open);
+  if(open)toggle.focus({preventScroll:true});
+});
 toggle.addEventListener('click',()=>dropdown(choices.hidden));
 document.addEventListener('keydown',e=>{
   if(e.key !== 'Escape' || panel.open) return;
@@ -827,10 +963,10 @@ document.addEventListener('focusin',e=>{
 matchMedia('(max-width:920px)').addEventListener('change',()=>mobileNav(false));
 
 const icon = id => '<svg aria-hidden="true" class="icon"><use href="#'+id+'"/></svg>';
-const photo = m => {
+const photo = (m,decorative=false) => {
   const img = $('.model[data-model="'+m.id+'"] img').cloneNode();
   img.removeAttribute('loading');
-  img.alt=m.name+' i färgen '+m.color.toLowerCase();
+  img.alt=decorative?'':m.name+' i färgen '+m.color.toLowerCase();
   return img.outerHTML;
 };
 const heading = text => '<h2 tabindex="-1" id="dialog-heading">'+text+'</h2>';
@@ -849,7 +985,7 @@ $('.close').addEventListener('click',closePanel);
 panel.addEventListener('click',e=>{if(e.target===panel)closePanel()});
 panel.addEventListener('close',()=>{
   body.replaceChildren();
-  if(returnFocus?.isConnected) returnFocus.focus({preventScroll:true});
+  if(returnFocus?.isConnected) (returnFocus.hidden?$('.catalog-tools [data-open="compare"]'):returnFocus).focus({preventScroll:true});
   lastScreen='';
 });
 
@@ -857,7 +993,7 @@ function detail(id) {
   const m=models.find(model=>model.id===id);
   if(!m)return;
   const fromGuide=lastScreen==='guide';
-  const extra=fromGuide ? '<button data-open="guide" class="text-btn">Tillbaka till guiden</button>' : '<button data-open="compare" class="text-btn">Jämför modeller</button>';
+  const extra=lastScreen==='compare'?'<button data-open="compare" class="text-btn">Tillbaka till jämförelsen</button>':fromGuide ? '<button data-open="guide" class="text-btn">Tillbaka till guiden</button>' : '<button data-open="compare" class="text-btn">Jämför modeller</button>';
   show('model','<div class="model-detail"><div>'+photo(m)+'</div><div class="content">'+heading(m.name)+
    '<p class="modal-copy">'+m.description+'</p><dl class="specs">'+
    '<div><dt>Rumsyta</dt><dd>Upp till '+m.limit+' m²</dd></div>'+
@@ -867,72 +1003,123 @@ function detail(id) {
    '<div class="actions"><button class="btn" data-open="contact" data-product="'+m.id+'">Fråga om '+m.name.split(' ')[1]+'</button>'+extra+'</div>'+note+'</div></div>');
 }
 
-function compare() {
-  const row = (label,value)=>'<tr><th scope="row">'+label+'</th>'+models.map(m=>'<td>'+value(m)+'</td>').join('')+'</tr>';
-  show('compare','<div class="content">'+heading('Jämför modeller')+
-    '<p class="modal-copy">Alla tre har samma typ av filter, autoläge och nattläge. Välj efter rummets storlek och hur mycket golvyta du har.</p>'+
-    '<table class="comparison" aria-label="Skillnader mellan Svalas luftrenare"><thead><tr><td></td>'+
-    models.map(m=>'<th scope="col"><button data-model="'+m.id+'">'+photo(m)+m.name.split(' ')[1]+'</button></th>').join('')+
-    '</tr></thead><tbody>'+row('Rum upp till',m=>m.limit+' m²')+row('Höjd',m=>m.height+' cm')+row('Bredd',m=>m.width+' cm')+
-    row('Färg',m=>m.color)+'</tbody><tfoot><tr><td></td>'+
-    models.map(m=>'<td><button data-model="'+m.id+'" aria-label="Visa '+m.name+'">Visa</button></td>').join('')+
-    '</tr></tfoot></table><button class="btn" data-open="guide">'+icon('settings')+'Hitta rätt modell</button>'+note+'</div>');
-}
-
 function recommend(size) {return models.find(m=>size<=m.limit)}
 const formatArea=new Intl.NumberFormat('sv-SE',{maximumFractionDigits:2});
 const measurements={mode:'area',length:'',width:''};
+let roomChosen=false;
+const sqm = val=>formatArea.format(val)+' m²';
+
+function showMatch() {
+  const match=roomChosen && recommend(area);
+  for(const card of document.querySelectorAll('.model[data-model]')) {
+    const active=!!match && card.dataset.model===match.id;
+    card.classList.toggle('picked',active);
+    const caption=card.querySelector('.sub');
+    if(!caption.dataset.original)caption.dataset.original=caption.textContent;
+    caption.textContent=active?'Vårt val för '+sqm(area):caption.dataset.original;
+  }
+  $('#adjust-room').hidden=!roomChosen;
+  if(roomChosen){
+    $('#adjust-room span').textContent=sqm(area);
+    $('#adjust-room').setAttribute('aria-label','Ändra rumsyta, '+sqm(area));
+  }
+}
+function compare() {
+  const best=roomChosen && recommend(area);
+  const mark=m=>best===m?' class="match"':'';
+  const row=(label,value)=>'<tr><th scope="row">'+label+'</th>'+models.map(m=>'<td'+mark(m)+'>'+value(m)+'</td>').join('')+'</tr>';
+  const context=!roomChosen?'Jämför hur stora rum modellerna klarar och hur mycket plats de tar.':
+    best?'<strong>'+best.name+'</strong> är den minsta modellen som täcker '+sqm(area)+'.':
+    'Ingen enskild modell täcker hela rummet på '+sqm(area)+'.';
+  const feet=models.map(m=>'<td'+mark(m)+'><button data-model="'+m.id+'" aria-label="Visa '+m.name+'">Visa</button></td>').join('');
+  show('compare','<div class="content">'+heading('Jämför modeller')+
+    '<p class="modal-copy">'+context+'</p>'+
+    '<table class="comparison" aria-label="Skillnader mellan Svalas luftrenare"><thead><tr><td></td>'+
+    models.map(m=>'<th scope="col"'+mark(m)+'><button data-model="'+m.id+'" aria-label="'+m.name+'">'+photo(m,true)+m.name.split(' ')[1]+'</button></th>').join('')+
+    '</tr></thead><tbody>'+row('Rum upp till',m=>sqm(m.limit))+
+    (roomChosen?row('För '+sqm(area),m=>area<=m.limit?'Ja':'Nej'):'')+
+    row('Höjd',m=>m.height+' cm')+row('Bredd',m=>m.width+' cm')+
+    row('Färg',m=>m.color)+'</tbody><tfoot><tr><td></td>'+feet+'</tr></tfoot></table>'+
+    '<p class="shared">Alla tre har samma typ av filter, autoläge och nattläge.</p>'+
+    '<button class="btn" data-open="guide">'+icon('settings')+(roomChosen?'Ändra rumsyta':'Hitta rätt modell')+'</button>'+note+'</div>');
+}
+
 function guide() {
-  show('guide','<div class="content">'+heading('Hitta rätt modell')+
+  show('guide','<div class="guide-grid"><div class="content room-picker">'+heading('Hitta rätt modell')+
     '<p class="modal-copy">Hur stort är rummet? Räkna med hela ytan om kök och vardagsrum hänger ihop.</p>'+
     '<div class="area-tabs" role="group" aria-label="Välj hur du anger rummets storlek">'+
     '<button data-mode="area" aria-controls="known-size" aria-pressed="true">Jag vet ytan</button>'+
     '<button data-mode="dimensions" aria-controls="measurements" aria-pressed="false">Längd × bredd</button></div>'+
-    '<div id="known-size"><label class="guide-label" for="area">Rumsyta <output for="area" id="size"></output></label>'+
-    '<input type="range" min="5" max="100" step="1" value="30" id="area">'+
-    '<div class="range-ends" aria-hidden="true"><span>5 m²</span><span>100 m²</span></div></div>'+
+    '<div id="known-size"><div class="guide-label"><label for="area">Rumsyta</label><output for="area" id="size" aria-live="off"></output></div>'+
+    '<input type="range" min="1" max="100" step="1" value="30" id="area">'+
+    '<div class="range-ends" aria-hidden="true"><span>1 m²</span><span id="max-area">100 m²</span></div></div>'+
     '<div id="measurements" hidden><div class="dimensions">'+
-    '<label class="field">Längd i meter<input id="length" inputmode="decimal" maxlength="6" placeholder="t.ex. 4,5" autocomplete="off"></label>'+
-    '<label class="field">Bredd i meter<input id="width" inputmode="decimal" maxlength="6" placeholder="t.ex. 5" autocomplete="off"></label>'+
+    '<label class="field">Längd i meter<input id="length" aria-describedby="measure-answer" inputmode="decimal" maxlength="6" placeholder="t.ex. 4,5" autocomplete="off"></label>'+
+    '<label class="field">Bredd i meter<input id="width" aria-describedby="measure-answer" inputmode="decimal" maxlength="6" placeholder="t.ex. 5" autocomplete="off"></label>'+
     '</div><div id="measure-answer" role="status"></div></div>'+
-    '<div id="advice" aria-live="polite"></div><div class="actions" id="guide-actions"></div>'+note+'</div>');
+    '<div class="guide-more"><button data-open="compare" class="text-btn">'+icon('compare')+'Jämför alla modeller</button>'+note+'</div></div>'+
+    '<div class="result" id="result"><div id="advice" aria-live="polite" aria-atomic="true"></div>'+
+    '<div class="actions" id="guide-actions"></div></div></div>');
   const range = $('#area');
-  range.value=Math.max(5,Math.min(100,Math.ceil(area)));
   const fields=['length','width'];
+  const output=$('#measure-answer');
   let chosen=null;
-  function refresh() {
+  function refresh(edited=false) {
     const isArea=measurements.mode==='area';
     if(isArea) {
-      area=Number(range.value);
-      $('#size').value=area+' m²';
-      range.setAttribute('aria-valuetext',area+' kvadratmeter');
+      if(edited) {
+        area=Number(range.value);
+        measurements.length=measurements.width='';
+        for(const field of fields)$('#'+field).value='';
+      }
+      $('#size').value=sqm(area);
+      range.setAttribute('aria-valuetext',formatArea.format(area)+' kvadratmeter');
+      range.style.setProperty('--pos',((range.valueAsNumber-Number(range.min))/(Number(range.max)-Number(range.min))*100)+'%');
     } else {
       const values=fields.map(field=>measurements[field].trim());
-      const valid=values.map(v=>/^\d{1,3}([.,]\d{1,2})?$/.test(v)&&parseFloat(v.replace(',','.'))>0);
-      const output=$('#measure-answer');
+      const valid=values.map(v=>/^\d{1,3}([.,]\d{1,2})?$/.test(v)&&Number(v.replace(',','.'))>0);
+      const bad=fields.filter((field,i)=>{
+        const error=Boolean(values[i]&&!valid[i]);
+        $('#'+field).setAttribute('aria-invalid',String(error));
+        return error;
+      });
       if(!valid.every(Boolean)) {
-        const invalid=values.some((v,i)=>v&&!valid[i]);
-        output.classList.toggle('invalid',invalid);
-        output.textContent=invalid?'Ange positiva mått i meter, till exempel 4,5.':'Ange båda måtten så räknar vi ut ytan.';
+        output.classList.toggle('invalid',!!bad.length);
+        const which=bad.length===2?'längd och bredd':bad[0]==='width'?'bredd':'längd';
+        output.textContent=bad.length?'Ange '+which+' i meter med ett positivt tal, till exempel 4,5.':'Ange båda måtten så räknar vi ut ytan.';
         $('#advice').replaceChildren();$('#guide-actions').replaceChildren();
+        $('#result').classList.add('unmeasured');
+        $('#result').style.backgroundImage='url("'+$('#om img').getAttribute('src')+'")';
+        if(edited){roomChosen=false;showMatch()}
         chosen=null;
         return;
       }
       const [l,b]=values.map(v=>Math.round(Number(v.replace(',','.'))*100));
       area=Math.ceil(l*b/100)/100;
       output.classList.remove('invalid');
-      output.textContent='Rumsyta '+formatArea.format(area)+' m²';
+      output.textContent='Rumsyta '+sqm(area);
     }
+    if(edited){roomChosen=true;showMatch()}
     const m=recommend(area);
     if(chosen===m) return;
     chosen=m;
-    $('#advice').innerHTML=m ? '<div class="suggestion">'+photo(m)+'<div><h3>'+m.name+'</h3><p>Den minsta modellen som täcker ditt rum. Passar upp till '+m.limit+' m².</p></div></div>'
-    : '<div class="suggestion large"><div><h3>Större än 75 m²</h3><p>Rummet är större än vad en Svala Max är avsedd för. Kontakta oss för att diskutera hur du kan dela upp ytan i flera zoner.</p></div></div>';
-    $('#guide-actions').innerHTML=(m?'<button class="btn" data-model="'+m.id+'">Visa '+m.name+'</button>':'<button class="btn" data-open="contact" data-large="true">Kontakta oss</button>')+
-    '<button data-open="compare" class="text-btn">Jämför alla</button>';
+    $('#result').classList.toggle('large',!m);
+    $('#result').classList.remove('unmeasured');
+    $('#result').style.removeProperty('background-image');
+    $('#advice').innerHTML=m ? '<div class="suggestion"><div class="studio">'+photo(m,true)+'</div><div class="verdict"><span class="kicker">Vårt val för ditt rum</span><h3>'+m.name+'</h3><p>Upp till '+sqm(m.limit)+' · '+m.color+'</p></div></div>'
+    : '<div class="suggestion large"><div class="verdict"><h3>Större än 75 m²</h3><p>Ingen enskild modell täcker hela ytan. Vi hjälper dig gärna att dela upp den i mindre zoner.</p></div></div>';
+    $('#guide-actions').innerHTML=m?'<button class="btn" data-model="'+m.id+'">Visa '+m.name+icon('right')+'</button>':'<button class="btn" data-open="contact" data-large="true">Kontakta oss</button>';
   }
   function change(mode) {
     measurements.mode=mode;
+    if(mode==='area'){
+      range.min=String(Math.min(1,area));
+      range.max=String(Math.max(100,Math.ceil(area)));
+      range.step=Number.isInteger(area)?'1':'any';
+      range.value=String(area);
+      $('.range-ends span').textContent=sqm(Number(range.min));
+      $('#max-area').textContent=sqm(Number(range.max));
+    }
     $('#known-size').hidden=mode!=='area';
     $('#measurements').hidden=mode==='area';
     document.querySelectorAll('.area-tabs button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.mode===mode)));
@@ -941,10 +1128,17 @@ function guide() {
   fields.forEach(field=>{
     const input=$('#'+field);
     input.value=measurements[field];
-    input.addEventListener('input',()=>{measurements[field]=input.value;refresh()});
+    input.addEventListener('input',()=>{measurements[field]=input.value;refresh(true)});
   });
   document.querySelectorAll('.area-tabs button').forEach(button=>button.addEventListener('click',()=>change(button.dataset.mode)));
-  range.addEventListener('input',refresh);
+  range.addEventListener('input',()=>{
+    if(range.step==='any'){
+      const v=range.valueAsNumber;
+      range.min='1';range.step='1';range.value=String(Math.max(1,Math.round(v)));
+      $('.range-ends span').textContent='1 m²';
+    }
+    refresh(true);
+  });
   change(measurements.mode);
 }
 
@@ -999,6 +1193,10 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('.dropdown'))dropdown(false);
   if(!e.target.closest('header')||target?.matches('a,[data-open],[data-model]')) mobileNav(false);
   if(!target) return;
+  if(lastScreen==='guide' && !$('#result').classList.contains('unmeasured') && (target.dataset.model || target.dataset.open==='compare')) {
+    roomChosen=true;
+    showMatch();
+  }
   if(target.dataset.model) detail(target.dataset.model);
   if(target.dataset.open==='guide') guide();
   if(target.dataset.open==='compare') compare();
